@@ -1,0 +1,2 @@
+# GelincikAPP
+GelincikAPP Android uygulaması
